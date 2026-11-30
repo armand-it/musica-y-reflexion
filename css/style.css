@@ -489,3 +489,51 @@ footer .cita {
     display: flex;
   }
 }
+
+/* =========================================
+   ESTILOS PARA LAS PÁGINAS HUB (Menús intermedios)
+   ========================================= */
+.hub-container {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.hub-titulo {
+  font-size: 1.5rem;
+  color: var(--texto-titulos);
+  margin-bottom: 10px;
+}
+
+.hub-intro {
+  font-size: 1rem;
+  color: var(--texto-principal);
+  margin-bottom: 30px;
+  font-style: italic;
+}
+
+.hub-opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.hub-btn {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--btn-fondo);
+  color: var(--letra-borde);
+  padding: 15px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: 2px solid var(--letra-borde);
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.hub-btn:hover {
+  background-color: var(--btn-hover);
+  transform: scale(1.02); /* Efecto sutil al pasar el ratón */
+}
