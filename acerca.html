@@ -17,10 +17,26 @@
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="evangelio.html" class="btn-evangelio-nav">El Evangelio</a></li>
-            <li><a href="acerca.html" class="activo" style="color: var(--letra-borde);">Acerca de</a></li>
+            <li><a href="acerca.html" style="color: var(--letra-borde);">Acerca de</a></li>
             <li><a href="#" style="color: #999; cursor: default;">Testimonios (Pronto...)</a></li>
         </ul>
     </nav>
+
+    <!-- CONTROLES DE ACCESIBILIDAD -->
+    <div class="controles-letra">
+        <div class="grupo-control">
+            <span>Tamaño:</span>
+            <button id="btn-aumentar" class="btn-acc" title="Aumentar letra">A+</button>
+            <button id="btn-disminuir" class="btn-acc" title="Disminuir letra">A-</button>
+        </div>
+        
+        <div class="grupo-control">
+            <span>Tema:</span>
+            <button class="btn-acc btn-tema" data-tema="claro" title="Tema Claro">☀️</button>
+            <button class="btn-acc btn-tema" data-tema="sepia" title="Tema Sepia">📜</button>
+            <button class="btn-acc btn-tema" data-tema="oscuro" title="Tema Oscuro">🌙</button>
+        </div>
+    </div>
 
     <!-- Contenido de Acerca de -->
     <div class="entrada" style="border-bottom: none;">
@@ -28,12 +44,12 @@
         <h2>Bienvenido a este espacio</h2>
         <p>Este es un sitio alejado de los debates y del ruido. Es un rincón tranquilo, un lugar seguro para el que va en el metro de camino al trabajo, o en su camino de regreso cansado; para el que cuida a su madre en cama, para el joven que disfruta de un buen piano, o para el adulto que ama la música. No todo tiene que ser difícil; a veces solo necesitamos un lugar de paz para respirar.</p>
         <p>Aquí encontrarás cantos, himnos y reflexiones que hablan de fe, esperanza y amor a Dios. Pero también encontrarás un espacio para explorar el mensaje del Evangelio, conocer más sobre la salvación y descubrir la esperanza que hay en Jesús.</p>
-        <p>Además, en cada publicación, compartimos los testimonios y comentarios reales que las personas dejan en los videos de YouTube. Porque creemos que la "cruda realidad" de las personas, sus luchas y sus esperanzas, y las respuestas que han recibido de Dios, son el mejor reflejo de lo que Él puede hacer en medio de nuestras circunstancias.</p>
+        <p>Además, en cada publicación, compartimos los testimonios y comentarios reales que las personas dejan en los videos de YouTube. Porque creemos que la "cruda realidad" de la gente, sus luchas y sus esperanzas, y las respuestas que han recibido de Dios, son el mejor reflejo de lo que Él puede hacer en medio de nuestras circunstancias.</p>
         <p>No importa cómo llegaste aquí, ni en qué punto de tu vida estés. Puedes escuchar, leer, irte y volver cuando quieras. No hay prisa. No hay obligación.</p>
 
         <h2>Un regalo sin condiciones</h2>
         <p>En internet hay un dicho muy famoso: <em>"Cuando algo es gratis, el producto eres tú"</em>. Vivimos en un mundo donde la generosidad a veces parece sospechosa, y donde muchos sitios web nos piden nuestros datos, nos llenan de anuncios o nos venden algo a cambio de un poco de contenido.</p>
-        <p>Aquí queremos romper esa regla. Este es un espacio sin anuncios (sólo los que pudieran traer de por sí los videos desde YouTube), sin ventas, sin suscripciones y sin letra pequeña. No estamos recolectando tus datos ni buscando un beneficio económico. No hay algoritmos persiguiéndote ni correos para hacerte spam.</p>
+        <p>Aquí queremos romper esa regla. Este es un espacio sin anuncios, sin ventas, sin suscripciones y sin letra pequeña. No estamos recolectando tus datos ni buscando un beneficio económico. No hay algoritmos persiguiéndote ni correos para hacerte spam.</p>
         <p>Detrás de esto no hay una gran empresa, ni una marca buscando posicionarse. Somos personas comunes, de una congregación pequeña, que amamos la música y queremos compartir la esperanza que hemos encontrado. Preferimos mantenernos en el anonimato para que el centro de atención no sea quién lo hace, sino el mensaje que se comparte.</p>
         <p>Lo único que hay detrás de este proyecto es el deseo de compartir un mensaje de esperanza, buena música y reflexiones que te acompañen en tu día. Lo que ves es lo que hay: <strong>un regalo</strong>.</p>
         <p>Y si en algún momento te sientes bendecido y quieres compartir este enlace con alguien más, esa será tu forma de agradecer. Pero no hay ninguna obligación. Puedes entrar, escuchar, leer, irte y volver cuando quieras. Sin compromisos.</p>
@@ -67,6 +83,33 @@ const menuToggle = document.getElementById('mobile-menu');
 const navLinks = document.getElementById('nav-links');
 menuToggle.addEventListener('click', function() {
     navLinks.classList.toggle('active');
+});
+
+// Lógica para el tamaño de la fuente
+let tamanoActual = 100; 
+const tamanoGuardado = localStorage.getItem('tamanoFuente');
+if (tamanoGuardado) {
+    tamanoActual = parseInt(tamanoGuardado);
+    document.body.style.fontSize = `${tamanoActual}%`;
+}
+document.getElementById('btn-aumentar').addEventListener('click', () => {
+    if (tamanoActual < 150) { tamanoActual += 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+document.getElementById('btn-disminuir').addEventListener('click', () => {
+    if (tamanoActual > 80) { tamanoActual -= 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+
+// Lógica para los Temas de Color
+const botonesTema = document.querySelectorAll('.btn-tema');
+const temaGuardado = localStorage.getItem('temaColor');
+if (temaGuardado && temaGuardado !== 'claro') { document.body.classList.add(`tema-${temaGuardado}`); }
+botonesTema.forEach(boton => {
+    boton.addEventListener('click', function() {
+        const tema = this.getAttribute('data-tema');
+        document.body.classList.remove('tema-oscuro', 'tema-sepia');
+        if (tema !== 'claro') { document.body.classList.add(`tema-${tema}`); }
+        localStorage.setItem('temaColor', tema);
+    });
 });
 </script>
 
