@@ -568,12 +568,3 @@ footer .cita {
   object-fit: cover; /* Rellena el marco sin deformar el video */
   display: block;
 }
-
-/* Ajuste para móviles: 1 columna (uno debajo de otro) */
-@media (max-width: 600px) {
-  .collage-personas {
-    grid-template-columns: 1fr; 
-    gap: 15px;
-    max-width: 350px; /* Evita que el video se estire demasiado en pantallas grandes de cel */
-  }
-}
