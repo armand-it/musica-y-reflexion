@@ -568,3 +568,21 @@ footer .cita {
   object-fit: cover; /* Rellena el marco sin deformar el video */
   display: block;
 }
+
+/* =========================================
+   IMAGEN DENTRO DE ARTÍCULOS ("Saber Más")
+   ========================================= */
+.imagen-articulo {
+  display: block;
+  margin: 20px auto;
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.imagen-articulo:hover {
+  transform: scale(1.03);
+}
