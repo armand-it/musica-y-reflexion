@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{TITULO_HUB}}</title>
-    <!-- Conectamos al CSS del proyecto principal -->
+    <!-- Conectamos al CSS del proyecto principal (retrocede un nivel porque estamos en saber-mas/) -->
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -20,6 +20,14 @@
         </div>
     </div>
 </div>
+
+<!-- Script para heredar el tema (claro/sepia/oscuro) de la página principal -->
+<script>
+    const temaGuardado = localStorage.getItem('temaColor');
+    if (temaGuardado && temaGuardado !== 'claro') {
+        document.body.classList.add(`tema-${temaGuardado}`);
+    }
+</script>
 
 </body>
 </html>
