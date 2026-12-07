@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Conoce mas sobre la adoración</title>
-    <!-- Conectamos al CSS del proyecto principal -->
+    <title>La adoración</title>
+    <!-- Conectamos al CSS del proyecto principal (retrocede un nivel porque estamos en saber-mas/) -->
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
 <div class="contenedor-blog">
     <div class="hub-container">
-        <h1 class="hub-titulo">Conoce mas sobre la adoración</h1>
+        <h1 class="hub-titulo">La adoración</h1>
         <p class="hub-intro">¿Qué te gustaría explorar ahora?</p>
         
         <!-- Aquí el generador inyectará los botones -->
@@ -22,6 +22,14 @@
         </div>
     </div>
 </div>
+
+<!-- Script para heredar el tema (claro/sepia/oscuro) de la página principal -->
+<script>
+    const temaGuardado = localStorage.getItem('temaColor');
+    if (temaGuardado && temaGuardado !== 'claro') {
+        document.body.classList.add(`tema-${temaGuardado}`);
+    }
+</script>
 
 </body>
 </html>
