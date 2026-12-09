@@ -575,9 +575,9 @@ footer .cita {
 .imagen-articulo {
   display: block;
   margin: 20px auto;
-  max-width: 400px;
-  width: 100%;
-  height: auto;
+  width: 100%;       /* 👈 Aseguramos que ocupe el 100% disponible */
+  max-width: 400px;  /* 👈 Pero nunca más de 400px */
+  height: auto;      /* 👈 Mantiene la proporción */
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
   transition: transform 0.3s ease;
