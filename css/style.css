@@ -75,7 +75,6 @@ h1 {
 }
 
 /* Contenedor responsive para videos de YouTube (16:9) */
-/* Contenedor del video y la fachada */
 .video-responsive {
   position: relative;
   padding-bottom: 56.25%; /* 16:9 */

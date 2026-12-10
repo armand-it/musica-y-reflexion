@@ -42,15 +42,39 @@
     <div class="entrada" style="border-bottom: none;">
         
         <h2>Bienvenido a este espacio</h2>
-        <p>Este es un sitio alejado de los debates y del ruido. Es un rincón tranquilo, un lugar seguro para el que va en el metro de camino al trabajo, o en su camino de regreso cansado; para el que cuida a su madre en cama; para el joven que disfruta de un buen piano, o para el adulto que ama la música. También es un espacio para quienes, por razones laborales, tienen que vivir fuera de su país y a veces sienten el peso de la distancia; y para todos aquellos que, sin importar dónde se encuentren, hablan nuestro idioma. No todo tiene que ser difícil; a veces solo necesitamos un lugar de paz para respirar.</p>
+
+        <!-- Reproductor de Audio (TTS) -->
+        <div class="audio-container oculto" id="zona-audio" style="margin-bottom: 20px;">
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <button id="btn-play-audio" class="btn-compartir" style="background-color: #1a73e8; display: flex; align-items: center; gap: 8px;">
+                    🎧 Escuchar
+                </button>
+                <button id="btn-rewind" class="btn-compartir" style="background-color: #6c757d; display: none;" title="Retroceder 10s">
+                    ⏪ 10s
+                </button>
+            </div>
+            <audio id="mi-audio" style="display: none;">
+                <source id="fuente-audio" src="https://archive.org/download/acercattsfinal/acercattsfinal.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <p>Este es un sitio alejado de los debates y del ruido. Un rincón tranquilo, un lugar seguro para el que va en el metro de camino al trabajo, o para el que vuelve a casa cansado. Para el joven que ama la música o para el adulto que gusta de un buen piano, también lo es para quien cuida a su madre en cama.</p>
         
-                <!-- Collage de ilustraciones (GIFs) -->
+        <p>También es un espacio para quienes, por razones laborales, viven fuera de su país y sienten el peso de la distancia (tengo buenos amigos en esa situación). Es irrelevante dónde te encuentres; no todo tiene que ser difícil. A veces solo necesitamos un lugar de paz para respirar.</p>
+        
+        <p>Aquí encontrarás música cristiana y reflexiones que hablan de fe, esperanza y amor a Dios. También encontrarás un espacio para explorar el mensaje del Evangelio, conocer más sobre la salvación y descubrir la esperanza que hay en Jesús.</p>
+        
+        <p>Además, en cada publicación compartimos los testimonios y comentarios reales que las personas dejan en los videos de YouTube. Creemos que la "cruda realidad" de las personas, sus luchas y sus esperanzas, y las respuestas que han recibido de Dios, son el mejor reflejo de lo que Él puede hacer en medio de nuestras circunstancias.</p>
+        
+        <p>No importa cómo llegaste aquí, ni en qué punto de tu vida estés. Puedes escuchar, leer, irte y volver cuando quieras. <strong>No hay prisa. No hay obligación.</strong></p>
+
+        <!-- Collage de ilustraciones -->
         <div class="collage-personas">
             <div class="collage-item">
                 <img src="img/extranjero.webp" alt="Extranjero">
             </div>
             <div class="collage-item">
-                <img src="img/clinica.webp" alt="Cuidadorad">
+                <img src="img/clinica.webp" alt="Cuidador">
             </div>
             <div class="collage-item">
                 <img src="img/campo.webp" alt="Campo">
@@ -59,32 +83,50 @@
                 <img src="img/metro.webp" alt="Metro">
             </div>
         </div>
-        
-        <p>Aquí encontrarás cantos, himnos y reflexiones que hablan de fe, esperanza y amor a Dios. Pero también encontrarás un espacio para explorar el mensaje del Evangelio, conocer más sobre la salvación y descubrir la esperanza que hay en Jesús.</p>
-        <p>Además, en cada publicación, compartimos los testimonios y comentarios reales que las personas dejan en los videos de YouTube. Porque creemos que la "cruda realidad" de la gente, sus luchas y sus esperanzas, y las respuestas que han recibido de Dios, son el mejor reflejo de lo que Él puede hacer en medio de nuestras circunstancias.</p>
-        <p>No importa cómo llegaste aquí, ni en qué punto de tu vida estés. Puedes escuchar, leer, irte y volver cuando quieras. No hay prisa. No hay obligación.</p>
 
         <h2>Un regalo sin condiciones</h2>
-        <p>En internet hay un dicho muy famoso: <em>"Cuando algo es gratis, el producto eres tú"</em>. Vivimos en un mundo donde la generosidad a veces parece sospechosa, y donde muchos sitios web nos piden nuestros datos, nos llenan de anuncios o nos venden algo a cambio de un poco de contenido.</p>
+        
+        <p>En internet hay un dicho muy famoso: <em>"Cuando algo es gratis, el producto eres tú"</em>. Vivimos en un mundo donde la generosidad a veces parece sospechosa, y donde muchos sitios web nos piden datos, nos llenan de anuncios o nos venden algo a cambio de un poco de contenido.</p>
+        
         <p>Aquí queremos romper esa regla. Este es un espacio sin anuncios, sin ventas, sin suscripciones y sin letra pequeña. No estamos recolectando tus datos ni buscando un beneficio económico. No hay algoritmos persiguiéndote ni correos para hacerte spam.</p>
-        <p>Detrás de esto no hay una gran empresa, ni una marca buscando posicionarse. Somos personas comunes, de una congregación pequeña, que amamos la música y queremos compartir la esperanza que hemos encontrado. Preferimos mantenernos en el anonimato para que el centro de atención no sea quién lo hace, sino el mensaje que se comparte.</p>
+        
+        <p>Detrás de esto no hay una gran empresa ni una marca buscando posicionarse. Somos personas comunes, de una congregación pequeña, que amamos la música y queremos compartir la esperanza que hemos encontrado. <strong>Preferimos mantenernos en el anonimato</strong> para que el centro de atención no sea quién lo hace, sino el mensaje que se comparte.</p>
+        
         <p>Lo único que hay detrás de este proyecto es el deseo de compartir un mensaje de esperanza, buena música y reflexiones que te acompañen en tu día. Lo que ves es lo que hay: <strong>un regalo</strong>.</p>
+        
         <p>Y si en algún momento te sientes bendecido y quieres compartir este enlace con alguien más, esa será tu forma de agradecer. Pero no hay ninguna obligación. Puedes entrar, escuchar, leer, irte y volver cuando quieras. Sin compromisos.</p>
 
         <h2>La obra, el mensaje y su intérprete</h2>
-        <p>Hace años escuché una historia que me marcó. Una señora mayor, llena de dificultades y casi sin nada para comer, se refugiaba en la iglesia para orar. Unos jóvenes se dieron cuenta y, con la intención de burlarse de su fe, juntaron dinero y le dejaron unas bolsas de comida. Cuando la señora las vio, lloró de gratitud a Dios. Los jóvenes, riendo, le dijeron: "¡No es un milagro, fuimos nosotros!". La señora los miró con ternura y respondió: "Puede que ustedes hayan querido burlarse, pero Dios usó sus manos y recursos para responder a mi oración. Al final, ustedes fueron una bendición para mí".</p>
-        <p>Esta historia nos recuerda algo fundamental: Dios puede obrar a través de personas, incluso cuando no comprendamos sus motivaciones. Este espacio no es de debate; no nos enfocamos tampoco en juzgar los corazones (eso le corresponde a Dios), sino en el mensaje de esperanza que la música puede transmitir y en aportar un poquito a lo relativo de la parte escritural.</p>
-        <p>La obra y su autor son dos realidades distintas. Una canción puede contener un mensaje de fe, esperanza y amor a Dios, independientemente de la situación posterior de quien la interpretó. Además, es importante recordar que una obra musical involucra a muchas más personas de las que vemos en un escenario: compositores, arreglistas, productores, músicos de sesión, ingenieros de grabación, mezcla y un sinfín. Todos ellos, como nosotros, son seres humanos con aciertos y errores, que al menos en algún momento de su vida pudieron expresar una verdad genuina a través de su labor.</p>
-        <p>Las personas somos cambiantes y temporales; podemos experimentar momentos de cercanía con Dios y luego alejarnos, o viceversa. No nos corresponde ser jueces definitivos de la vida espiritual de los demás, porque no conocemos sus circunstancias actuales ni sus luchas.</p>
-        <p>Reconocer el valor de una canción no significa respaldar toda la vida de sus intérpretes o creadores. Escuchar, compartir o recomendar una composición no equivale a aprobar todas sus decisiones o creencias. El mensaje debe estar por encima del mensajero. La música que transmite una verdad bíblica seguirá siendo significativa, independientemente del testimonio posterior de quienes la crearon.</p>
+        
+        <p>Hace años escuché una historia que me marcó. Una señora mayor, llena de dificultades y casi sin nada para comer, se refugiaba en la iglesia para orar. Unos jóvenes se dieron cuenta y, con la intención de burlarse de su fe, juntaron dinero y le dejaron unas bolsas de comida.</p>
+        
+        <p>Cuando la señora las vio, lloró de gratitud a Dios. Los jóvenes, riendo, le dijeron: "¡No es un milagro, fuimos nosotros!". La señora los miró con ternura y respondió: <em>"Puede que ustedes hayan querido burlarse, pero Dios usó sus manos y recursos para responder a mi oración. Al final, ustedes fueron una bendición para mí"</em>.</p>
+        
+        <p>Esta historia nos recuerda algo fundamental: Dios puede obrar a través de personas, incluso cuando no comprendamos sus motivaciones. Este espacio no es de debate; no nos enfocamos en juzgar los corazones (eso le corresponde a Dios), sino en el mensaje de esperanza que la música puede transmitir y en aportar un poquito a la parte escritural.</p>
+        
+        <p>La obra y su autor son dos realidades distintas. Una canción puede contener un mensaje de fe, esperanza y amor a Dios, independientemente de la situación posterior de quien la interpretó. Además, una obra musical involucra a muchas más personas de las que vemos en un escenario: compositores, arreglistas, productores, músicos de sesión, ingenieros de grabación, mezcla y un sinfín.</p>
+        
+        <p>Todos ellos, como nosotros, son seres humanos con aciertos y errores, que al menos en algún momento de su vida pudieron expresar una verdad genuina a través de su labor.</p>
+        
+        <p>Las personas somos cambiantes y temporales; podemos experimentar momentos de cercanía con Dios y luego alejarnos, o viceversa. <strong>No nos corresponde ser jueces definitivos</strong> de la vida espiritual de los demás, porque no conocemos sus circunstancias actuales ni sus luchas.</p>
+        
+        <p>Reconocer el valor de una canción no significa respaldar toda la vida de sus intérpretes o creadores. Escuchar, compartir o recomendar una composición no equivale a aprobar todas sus decisiones o creencias. <strong>El mensaje debe estar por encima del mensajero.</strong> La música que transmite una verdad bíblica seguirá siendo significativa, independientemente del testimonio posterior de quienes la crearon.</p>
         
         <p style="margin-top: 20px;">
             <a href="postura-completa.html" class="btn-compartir" style="background-color: #1a73e8; text-decoration: none; display: inline-block;">📖 Si quieres leer nuestra postura con mayor amplitud sobre este tema, haz clic aquí</a>
         </p>
 
         <h2>Una comunidad real y una puerta abierta</h2>
-        <p>Queremos ser totalmente transparentes contigo: <strong>los testimonios que publiquemos en este espacio serán siempre reales y compartidos con el permiso de sus autores.</strong> No inventamos historias ni exageramos resultados. Si algún día ves un testimonio aquí, es porque alguien de verdad lo vivió y quiso compartirlo para animar a otros. En un mundo lleno de "marketing" y falsas promesas, preferimos la honestidad de una vida real transformada por Dios.</p>
-        <p>Si quieres dejar un saludo, si tienes una sugerencia musical o simplemente quieres contarnos cómo te ha bendecido este espacio, puedes usar el botón de <strong>"Escríbeme"</strong> o nuestro buzón de mensajes. Lo leeremos con atención y respeto. No hay compromiso, ni tendrás que registrarte a nada; solo queremos escucharte. Educadamente te solicito no pierdas tu tiempo intentando iniciar un debate.</p>
+        
+        <p>Queremos ser totalmente transparentes contigo: <strong>los testimonios que publiquemos en este espacio serán siempre reales y compartidos con el permiso de sus autores.</strong> No inventamos historias ni exageramos resultados. Si algún día ves un testimonio aquí, es porque alguien de verdad lo vivió y quiso compartirlo para animar a otros.</p>
+        
+        <p>En un mundo lleno de "marketing" y falsas promesas, preferimos la honestidad de una vida real transformada por Dios.</p>
+        
+        <p>Si quieres dejar un saludo, si tienes una sugerencia musical o simplemente quieres contarnos cómo te ha bendecido este espacio, puedes usar el botón de <strong>"Escríbeme"</strong> o nuestro buzón de mensajes. Lo leeremos con atención y respeto. No hay compromiso, ni tendrás que registrarte a nada; sólo queremos escucharte.</p>
+        
+        <p>Nuevamente, ¡bienvenido!</p>
+        
+        <p style="font-size: 0.9rem; color: #888; margin-top: 20px;">Educadamente te solicito no pierdas tu tiempo intentando iniciar un debate en caso de que esa pudiera ser tu intención.</p>
 
     </div>
 </div>
@@ -128,6 +170,50 @@ botonesTema.forEach(boton => {
         localStorage.setItem('temaColor', tema);
     });
 });
+
+// Lógica para verificar si el audio existe antes de mostrarlo
+const btnAudio = document.getElementById('btn-play-audio');
+const miAudio = document.getElementById('mi-audio');
+const fuenteAudio = document.getElementById('fuente-audio');
+const urlAudio = fuenteAudio.getAttribute('src');
+
+if (urlAudio && urlAudio.trim() !== '') {
+    fetch(urlAudio, { method: 'HEAD' })
+        .then(response => {
+            if (response.ok) {
+                document.getElementById('zona-audio').classList.remove('oculto');
+                const btnRewind = document.getElementById('btn-rewind');
+
+                btnAudio.addEventListener('click', function() {
+                    if (miAudio.paused) {
+                        miAudio.play();
+                        this.innerHTML = '⏸ Pausar';
+                        btnRewind.style.display = 'inline-block'; 
+                    } else {
+                        miAudio.pause();
+                        this.innerHTML = '🎧 Escuchar';
+                    }
+                });
+
+                btnRewind.addEventListener('click', function() {
+                    miAudio.currentTime -= 10; 
+                });
+
+                miAudio.addEventListener('ended', function() {
+                    btnAudio.innerHTML = '🎧 Escuchar';
+                    btnRewind.style.display = 'none'; 
+                });
+
+            } else {
+                document.getElementById('zona-audio').classList.add('oculto');
+            }
+        })
+        .catch(error => {
+            document.getElementById('zona-audio').classList.add('oculto');
+        });
+} else {
+    document.getElementById('zona-audio').classList.add('oculto');
+}
 </script>
 
 </body>
