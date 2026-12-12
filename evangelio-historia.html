@@ -13,12 +13,7 @@
 
     <!-- BARRA DE NAVEGACIÓN -->
     <nav class="navbar">
-        <!-- Botón de Hamburguesa (solo visible en celular) -->
-        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
-            ☰
-        </button>
-
-        <!-- Contenedor de los enlaces -->
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">☰</button>
         <ul class="nav-links" id="nav-links">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="hub-evangelio.html" class="btn-evangelio-nav activo">El Evangelio</a></li>
@@ -44,27 +39,94 @@
     </div>
 
     <div class="entrada" style="border-bottom: none;">
-        <h2>La historia de la deuda imposible</h2>
-        
-        <!-- Aquí iría el texto completo de tu historia de Juan -->
-        <p>Esta es la historia de un hombre llamado Juan...</p>
-        <p>Juan tiene un empleo normal y gana lo suficiente para vivir. Pero, a lo largo de los años, comienza a adquirir deudas...</p>
-        <p>(Pega aquí toda tu historia completa, con los párrafos separados y las citas bíblicas).</p>
-        
-        <p>Por eso los cristianos dicen que Jesús "pagó nuestra deuda". No significa que Dios recibió dinero, sino que Cristo asumió el costo y la pena que nosotros no podíamos asumir...</p>
+        <h2>La Historia de la Deuda Imposible</h2>
+        <p><em>Una historia para entender el Evangelio</em></p>
 
-        <h2>Tu turno</h2>
-        <p>Si esta historia te ha hecho reflexionar, aquí tienes una oración sencilla que puedes hacer en voz baja, en tu corazón. No hay fórmulas mágicas, solo una conversación honesta con Dios:</p>
+        <!-- Reproductor de Audio (TTS) - Oculto hasta que se ponga la URL -->
+        <div class="audio-container oculto" id="zona-audio" style="margin-bottom: 20px;">
+            <div style="display: flex; gap: 10px; align-items: center;">
+                <button id="btn-play-audio" class="btn-compartir" style="background-color: #1a73e8; display: flex; align-items: center; gap: 8px;">
+                    🎧 Escuchar
+                </button>
+                <button id="btn-rewind" class="btn-compartir" style="background-color: #6c757d; display: none;" title="Retroceder 10s">
+                    ⏪ 10s
+                </button>
+            </div>
+            <audio id="mi-audio" style="display: none;">
+                <!-- Aquí irá la URL de Archive.org cuando tengas el TTS -->
+                <source id="fuente-audio" src="" type="audio/mpeg">
+            </audio>
+        </div>
         
+        <p>Antes de empezar, hablemos de qué es el Evangelio. La palabra "evangelio" significa literalmente "buenas noticias". Pero para comprender por qué son buenas, primero tenemos que ser conscientes y honestos sobre nuestra propia situación.</p>
+
+        <p>El Evangelio no es un conjunto de reglas para ser una "buena persona", ni una filosofía de vida para tener éxito. Es la historia de cómo Dios mismo resolvió un problema que nosotros no podíamos resolver.</p>
+
+        <p>A veces, una historia ayuda más que mil definiciones. Te invito a conocer la historia de Juan, un hombre común con un problema que lo supera. Léela con calma y con el corazón abierto.</p>
+
+        <p>Imagina a un hombre llamado Juan. Tiene un empleo normal y gana lo suficiente para vivir. Pero, a lo largo de los años, comienza a adquirir deudas. Primero son pequeñas cantidades, después préstamos más grandes, intereses acumulados y obligaciones que no puede cubrir.</p>
+
+        <p>Llega un momento en que descubre que debe <strong>100 millones de pesos</strong>. Su problema ya no es que necesite trabajar un poco más o ahorrar mejor. Aunque entregara cada peso de su salario durante toda su vida, jamás podría pagar esa deuda. El problema supera completamente su capacidad.</p>
+
+        <p>Además, la ley exige que la deuda sea pagada. El juez no puede simplemente decir: "No importa, olvídalo, eres una buena persona". Si lo hiciera, dejaría de ser un juez justo. Juan enfrenta dos realidades que lo tienen atrapado: tiene una deuda real y no tiene manera de pagarla.</p>
+
+        <h3>El paralelismo con el pecado</h3>
+
+        <p>Según la Biblia, nuestra situación delante de Dios es muy similar. Dios es santo y justo. El pecado no es simplemente cometer errores; es una rebelión contra Dios.</p>
+
+        <p>La Escritura dice: <em>"Por cuanto todos pecaron y están destituidos de la gloria de Dios"</em> (Romanos 3:23). Cada pecado aumenta una deuda moral que tenemos delante de Dios. La diferencia es que no estamos hablando de dinero, sino de justicia.</p>
+
+        <p>Y aquí aparece el verdadero problema: <strong>ninguna cantidad de buenas obras puede eliminar los pecados ya cometidos</strong>. Ser mejor mañana no borra la culpa de ayer. Si una persona roba y después dona dinero a los pobres, la donación no elimina el robo.</p>
+
+        <p>De la misma manera, nuestras buenas obras no pueden cancelar la culpa de nuestros pecados.</p>
+
+        <p>Muchas personas intentan acercarse a Dios mediante buenas obras, la religión, la caridad o esfuerzos personales. Pero la Biblia afirma: <em>"Por gracia sois salvos por medio de la fe... no por obras"</em> (Efesios 2:8-9). No porque las obras sean malas, sino porque no pueden cancelar la deuda del pecado.</p>
+
+        <h3>La llegada del benefactor</h3>
+
+        <p>Ahora imagina que aparece una persona inmensamente rica. Ve la situación de Juan y le dice: "Yo pagaré toda tu deuda". No paga una parte. No negocia una reducción. La paga completamente. El banco recibe el dinero, la justicia queda satisfecha, la deuda desaparece y Juan queda libre.</p>
+
+        <p>Esto se acerca mucho a lo que enseña el cristianismo acerca de Jesús. ¿Por qué Jesús podía pagar la deuda?</p>
+
+        <p>Si otro pecador intentara pagar por nosotros, tendría su propia deuda. Pero Jesús vivió sin pecado. La Biblia dice que Él <em>"no hizo pecado"</em> (1 Pedro 2:22) y que <em>"Al que no conoció pecado, por nosotros lo hizo pecado"</em> (2 Corintios 5:21).</p>
+
+        <p>Como no tenía deuda propia, podía ofrecerse en lugar de otros.</p>
+
+        <p>En la cruz, Jesús tomó sobre sí el castigo que correspondía a nuestros pecados. Isaías lo había profetizado siglos antes: <em>"Mas él herido fue por nuestras rebeliones, molido por nuestros pecados"</em> (Isaías 53:5). Y Jesús mismo declaró: <em>"El Hijo del Hombre no vino para ser servido, sino para servir, y para dar su vida en rescate por muchos"</em> (Marcos 10:45).</p>
+
+        <p>La palabra "rescate" implica precisamente un precio pagado para liberar a alguien.</p>
+
+        <h3>Una diferencia importante</h3>
+
+        <p>Hay algo que hace aún más profunda esta ilustración. Si alguien te paga una deuda bancaria, quedas con saldo cero. Pero Dios hace más que dejar nuestra cuenta en cero: la Biblia enseña que también nos acredita la justicia de Cristo.</p>
+
+        <p>Es como si el benefactor no solo cancelara la deuda de Juan, sino que además depositara millones en su cuenta y lo adoptara como hijo. Por eso Pablo escribe: <em>"Justificados, pues, por la fe, tenemos paz para con Dios por medio de nuestro Señor Jesucristo"</em> (Romanos 5:1).</p>
+
+        <h3>¿Cómo recibe una persona ese regalo?</h3>
+
+        <p>Volviendo a la historia, imagina que el benefactor firma el cheque y presenta el pago. Juan tiene dos opciones: aceptar el regalo o rechazarlo e intentar pagar por sí mismo.</p>
+
+        <p>La Biblia enseña que la salvación se recibe por fe en Cristo: <em>"Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree no se pierda, mas tenga vida eterna"</em> (Juan 3:16). La fe no es "pagar una parte"; es confiar completamente en que Cristo ya hizo el pago completo.</p>
+
+        <h3>Conclusión</h3>
+
+        <p>La lógica central del evangelio puede resumirse así: Dios es justo, por lo que el pecado no puede ser ignorado. Todos somos pecadores, por lo que tenemos una deuda moral imposible de pagar.</p>
+
+        <p>Las buenas obras no cancelan la culpa pasada, pero Jesús vivió sin pecado y tomó sobre sí nuestro castigo en la cruz, satisfaciendo la justicia de Dios.</p>
+
+        <p>Por eso los cristianos dicen que Jesús "pagó nuestra deuda". No significa que Dios recibió dinero, sino que Cristo asumió el costo y la pena que nosotros no podíamos asumir, para que pudiéramos ser perdonados y reconciliados con Dios. Todo aquel que confía en Él recibe el perdón gratuitamente.</p>
+
+        <p>Si esta historia ha tocado tu corazón, es porque Dios ya está actuando dentro de ti. Si ya conocías el Evangelio pero no habías tomado una decisión, este es el momento. Y si es la primera vez que escuchas esto, no te preocupes por tener todas las respuestas; la fe es un camino que se recorre paso a paso, y hoy puedes dar el primero.</p>
+
+        <p>Si quieres dar ese paso, aquí tienes una oración sencilla. No es una fórmula mágica, es una conversación honesta con Aquel que te escucha. Te invito a que la hagas en voz alta:</p>
+
         <p style="font-style: italic; background-color: var(--bg-body); padding: 15px; border-left: 4px solid var(--letra-borde); border-radius: 5px;">
-            "Dios, reconozco que soy un pecador y que no puedo pagar mi deuda. Creo que Jesús murió en la cruz por mí y resucitó. Hoy decido confiar en Él como mi Salvador y entregarte mi vida. Amén."
+            "Dios, reconozco que soy un pecador. He fallado a mis seres queridos, a mis semejantes y, sobre todo, a ti, Señor. Reconozco que no puedo pagar mi deuda de pecado. Creo que Jesús murió en la cruz por mí y resucitó. Hoy decido confiar en Él como mi Salvador y entregarte mi vida. Amén."
         </p>
 
-        <p style="margin-top: 30px;">
-            <a href="hub-evangelio.html" class="btn-compartir" style="background-color: #6c757d; text-decoration: none; display: inline-block;">⬅ Volver a las opciones</a>
-        </p>
+        <p>Si hiciste esta oración, el siguiente paso es fundamental: busca una iglesia donde puedas aprender, crecer y compartir tu fe. Busca una comunidad donde la enseñanza se base en la Palabra de Dios (la Biblia) y no en libros o filosofías humanas. Una iglesia donde el punto central de atención sea Dios y el hombre pecador; donde se hable de la batalla del bien contra el mal, y no solo de nuestro bienestar o felicidad en esta tierra, sino que se preocupe también por el prójimo y por lo que hay más allá de este plano. La vida cristiana no se vive solo en Internet; se vive en comunidad.</p>
 
-        <!-- La liga discreta al otro camino -->
+        <!-- RELACIÓN CRUZADA HACIA LOS 4 PUNTOS -->
         <p style="font-size: 0.85rem; color: #888; margin-top: 40px; text-align: center;">
             Si en otro momento con calma quieres explorar la versión lógica de este mensaje, te invito a conocer <a href="evangelio-4-puntos.html" style="color: #888; text-decoration: underline;">los 4 puntos clave</a>.
         </p>
@@ -110,6 +172,50 @@ botonesTema.forEach(boton => {
         localStorage.setItem('temaColor', tema);
     });
 });
+
+// Lógica para verificar si el audio existe antes de mostrarlo
+const btnAudio = document.getElementById('btn-play-audio');
+const miAudio = document.getElementById('mi-audio');
+const fuenteAudio = document.getElementById('fuente-audio');
+const urlAudio = fuenteAudio.getAttribute('src');
+
+if (urlAudio && urlAudio.trim() !== '') {
+    fetch(urlAudio, { method: 'HEAD' })
+        .then(response => {
+            if (response.ok) {
+                document.getElementById('zona-audio').classList.remove('oculto');
+                const btnRewind = document.getElementById('btn-rewind');
+
+                btnAudio.addEventListener('click', function() {
+                    if (miAudio.paused) {
+                        miAudio.play();
+                        this.innerHTML = '⏸ Pausar';
+                        btnRewind.style.display = 'inline-block'; 
+                    } else {
+                        miAudio.pause();
+                        this.innerHTML = '🎧 Escuchar';
+                    }
+                });
+
+                btnRewind.addEventListener('click', function() {
+                    miAudio.currentTime -= 10; 
+                });
+
+                miAudio.addEventListener('ended', function() {
+                    btnAudio.innerHTML = '🎧 Escuchar';
+                    btnRewind.style.display = 'none'; 
+                });
+
+            } else {
+                document.getElementById('zona-audio').classList.add('oculto');
+            }
+        })
+        .catch(error => {
+            document.getElementById('zona-audio').classList.add('oculto');
+        });
+} else {
+    document.getElementById('zona-audio').classList.add('oculto');
+}
 </script>
 
 </body>
