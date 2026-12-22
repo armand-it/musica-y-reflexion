@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gansos de Navidd - Música y Reflexión</title>
+    <!-- Conectamos al CSS del proyecto principal usando ../ -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="contenedor-blog">
+    <h1>Música, canto y más...</h1>
+
+    <!-- BARRA DE NAVEGACIÓN (Se ocultará si está dentro del modal) -->
+    <nav class="navbar" id="navbar-articulo">
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../hub-evangelio.html" class="btn-evangelio-nav">El Evangelio</a></li>
+            <li><a href="../acerca.html">Acerca de</a></li>
+            <li><a href="#" style="color: #999; cursor: default;">Testimonios (Pronto...)</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTROLES DE ACCESIBILIDAD -->
+    <div class="controles-letra">
+        <div class="grupo-control">
+            <span>Tamaño:</span>
+            <button id="btn-aumentar" class="btn-acc" title="Aumentar letra">A+</button>
+            <button id="btn-disminuir" class="btn-acc" title="Disminuir letra">A-</button>
+        </div>
+        <div class="grupo-control">
+            <span>Tema:</span>
+            <button class="btn-acc btn-tema" data-tema="claro" title="Tema Claro">☀️</button>
+            <button class="btn-acc btn-tema" data-tema="sepia" title="Tema Sepia">📜</button>
+            <button class="btn-acc btn-tema" data-tema="oscuro" title="Tema Oscuro">🌙</button>
+        </div>        
+    </div>
+
+    <!-- Título del Artículo -->
+    <div class="entrada" style="border-bottom: none; padding-bottom: 0;">
+        <h2>Gansos de Navidad</h2>
+    </div>
+
+    <!-- Reproductor de Audio (Opcional) -->
+    <div class="audio-container oculto" id="zona-audio" style="margin-bottom: 20px;">
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <button id="btn-play-audio" class="btn-compartir" style="background-color: #1a73e8; display: flex; align-items: center; gap: 8px;">
+                🎧 Escuchar este artículo
+            </button>
+            <button id="btn-rewind" class="btn-compartir" style="background-color: #6c757d; display: none;" title="Retroceder 10s">
+                ⏪ 10s
+            </button>
+        </div>
+        <audio id="mi-audio" style="display: none;">
+            <source id="fuente-audio" src="https://archive.org/download/posturacompleta/posturacompleta.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Aquí va el texto del artículo -->
+    <div id="articulo" class="entrada">
+        <p>Esta es la historia de un hombre ateo que no podía comprender ni creer todo lo que Dios hizo por nosotros: nació en la persona de Jesús, habitó entre nosotros durante 33 años, murió y resucitó para perdonar nuestros pecados. Toda esta verdad le parecía muy irreal, una tontería.</p>
+        <p><strong>La noche de Navidad</strong></p>
+        <p>Una Nochebuena, su esposa decidió asistir con sus hijos a la parroquia para celebrar el nacimiento de Jesús, e invitó a su esposo a que la acompañara. Pero éste se negó, aduciendo que todo era una tontería.</p>
+        <figure class="imagen-articulo"><img src="../img/gansos1.webp" alt="Casa" loading="lazy" decoding="async"></figure>
+        <p>Pocos minutos después, el viento comenzó a soplar con mucha fuerza y se desató una ventisca, seguida por una fuerte tormenta de nieve. De repente, oyó golpes sobre una de las ventanas.</p>
+        <p>Salió para ver qué había pasado y descubrió que una bandada de gansos salvajes fue sorprendida por la tormenta de nieve. Perdidos y confundidos, los gansos daban aletazos y volaban en círculos, cegados por la borrasca.</p>
+        <figure class="imagen-articulo"><img src="../img/gansos2.webp" alt="Establo" loading="lazy" decoding="async"></figure>
+        <p><strong>Su intento de salvarlos</strong></p>
+        <p>Pensó que sería ideal que se quedaran en el granero hasta que el mal tiempo pasara. Por lo que se dirigió al establo, abrió las puertas y aguardó, con la esperanza de que entraran para protegerse.</p>
+        <p>Los gansos no se percataron de las intenciones del granjero. por el contrario seguían revoloteando. Intentó llamar su atención, pero solo consiguió asustarlos y que se alejaran.</p>
+        <p>Después de intentarlo de varias maneras, se dio cuenta de que las aves no seguirían a un ser humano. Pensó: <em>"Si fuera yo uno de ellos, entonces podría salvarlos"</em>.</p>
+        <p>Por lo que se le ocurrió una idea, entró al establo, tomó un ganso de su propiedad y lo llevó en brazos, paseándolo entre sus congéneres. Luego lo soltó, el ganso voló sobre ellos y se fue al interior del establo. Una por una, las otras aves lo siguieron hasta que todas estuvieron a salvo.</p>
+        <p>El campesino se quedó admirado, mientras las palabras que había pronunciado aún le resonaban en la cabeza: <em>"¡Si yo fuera uno de ellos, entonces sí que podría salvarlos!"</em>.</p>
+        <p>Todos aquellos pensamientos negativos, de pronto, comenzaron a tener sentido. Pudo darse cuenta de que toda esa escena que había experimentado era precisamente lo que había hecho Dios, al hacerse hombre en la persona de Jesús.</p>
+        <p><strong>El paralelismo</strong></p>
+        <p>Nosotros somos como aquellos gansos: estamos cegados al peligro, perdidos y a punto de perecer. El propósito de Jesús fue proveer el camino, una manera de guiarnos hasta la salvación.</p>
+        <p>Este suceso hizo reflexionar al granjero, por lo que se apresuró para ir al encuentro de su familia, donde sin dudarlo permitió que el Espíritu Santo entrara en su corazón y transformara su vida.</p>
+        <figure class="imagen-articulo"><img src="../img/gansos3.webp" alt="Iglesia" loading="lazy" decoding="async"></figure>
+        <p>Si te está costando encontrar tu rumbo, te sientes en oscuridad, y no encuentras el verdadero y único camino, como los gansos, entonces recuerda las palabras de Jesús: <em>"Yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí."</em> (Juan 14:6).</p>
+        <p>Dios te bendiga. ¡Feliz Navidad!</p>
+    </div>
+
+    <!-- Botón de Compartir -->
+    <button class="btn-compartir" id="btn-compartir-articulo">➦ Compartir este artículo</button>
+
+</div>
+
+<footer>
+    <p class="frase">"Cantad a Jehová cántico nuevo; cantad a Jehová, toda la tierra. Cantad a Jehová, bendecid su nombre; anunciad de día en día su salvación."</p>
+    <p class="cita">Salmo 96:1-2</p>
+</footer>
+
+<script>
+// 👇 LÓGICA PARA OCULTAR EL MENÚ SI ESTAMOS EN EL MODAL 👇
+// Si la página está dentro de un iframe (window.self !== window.top), ocultamos el menú.
+if (window.self !== window.top) {
+    document.getElementById('navbar-articulo').style.display = 'none';
+}
+
+// Lógica para el Menú Hamburguesa (solo se ejecutará visible o no)
+const menuToggle = document.getElementById('mobile-menu');
+const navLinks = document.getElementById('nav-links');
+if(menuToggle) {
+    menuToggle.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+    });
+}
+
+// Lógica para el tamaño de la fuente
+let tamanoActual = 100; 
+const tamanoGuardado = localStorage.getItem('tamanoFuente');
+if (tamanoGuardado) {
+    tamanoActual = parseInt(tamanoGuardado);
+    document.body.style.fontSize = `${tamanoActual}%`;
+}
+document.getElementById('btn-aumentar').addEventListener('click', () => {
+    if (tamanoActual < 150) { tamanoActual += 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+document.getElementById('btn-disminuir').addEventListener('click', () => {
+    if (tamanoActual > 80) { tamanoActual -= 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+
+// Lógica para los temas
+const botonesTema = document.querySelectorAll('.btn-tema');
+const temaGuardado = localStorage.getItem('temaColor');
+if (temaGuardado && temaGuardado !== 'claro') { document.body.classList.add(`tema-${temaGuardado}`); }
+botonesTema.forEach(boton => {
+    boton.addEventListener('click', function() {
+        const tema = this.getAttribute('data-tema');
+        document.body.classList.remove('tema-oscuro', 'tema-sepia');
+        if (tema !== 'claro') { document.body.classList.add(`tema-${tema}`); }
+        localStorage.setItem('temaColor', tema);
+    });
+});
+
+// Lógica para compartir el artículo
+document.getElementById('btn-compartir-articulo').addEventListener('click', function() {
+    const url = window.location.href; 
+    const titulo = document.title.replace(" - Música y Reflexión", ""); 
+    const mensaje = `Te comparto este artículo: ${titulo}\n\nLéelo aquí: ${url}`;
+    window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(mensaje)}`, '_blank');
+});
+
+// Lógica para verificar si el audio existe antes de mostrarlo
+const btnAudio = document.getElementById('btn-play-audio');
+const miAudio = document.getElementById('mi-audio');
+const fuenteAudio = document.getElementById('fuente-audio');
+const urlAudio = fuenteAudio.getAttribute('src');
+
+if (urlAudio && urlAudio.trim() !== '') {
+    fetch(urlAudio, { method: 'HEAD' })
+        .then(response => {
+            if (response.ok) {
+                document.getElementById('zona-audio').classList.remove('oculto');
+                const btnRewind = document.getElementById('btn-rewind');
+
+                btnAudio.addEventListener('click', function() {
+                    if (miAudio.paused) {
+                        miAudio.play();
+                        this.innerHTML = '⏸ Pausar audio';
+                        btnRewind.style.display = 'inline-block'; 
+                    } else {
+                        miAudio.pause();
+                        this.innerHTML = '🎧 Escuchar este artículo';
+                    }
+                });
+
+                btnRewind.addEventListener('click', function() {
+                    miAudio.currentTime -= 10; 
+                });
+
+                miAudio.addEventListener('ended', function() {
+                    btnAudio.innerHTML = '🎧 Escuchar este artículo';
+                    btnRewind.style.display = 'none'; 
+                });
+
+            } else {
+                document.getElementById('zona-audio').classList.add('oculto');
+            }
+        })
+        .catch(error => {
+            document.getElementById('zona-audio').classList.add('oculto');
+        });
+} else {
+    document.getElementById('zona-audio').classList.add('oculto');
+}
+</script>
+
+</body>
+</html>

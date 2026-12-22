@@ -570,18 +570,26 @@ footer .cita {
 
 /* =========================================
    IMAGEN DENTRO DE ARTÍCULOS ("Saber Más")
+   Soporta vertical (400×711), horizontal (711×400) y cuadrada (1:1)
    ========================================= */
 .imagen-articulo {
   display: block;
   margin: 20px auto;
-  width: 100%;       /* 👈 Aseguramos que ocupe el 100% disponible */
-  max-width: 400px;  /* 👈 Pero nunca más de 400px */
-  height: auto;      /* 👈 Mantiene la proporción */
+  text-align: center; /* Centra la imagen dentro del figure */
+}
+
+.imagen-articulo img {
+  display: block;
+  margin: 0 auto;
+  height: auto;        /* Respeta la proporción natural */
+  width: auto;         /* Respeta el tamaño natural */
+  max-width: 100%;     /* Nunca más ancha que el contenedor */
+  max-height: 80vh;    /* Tope de alto para verticales en pantallas pequeñas */
   border-radius: 12px;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
   transition: transform 0.3s ease;
 }
 
-.imagen-articulo:hover {
+.imagen-articulo img:hover {
   transform: scale(1.03);
 }

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Verdadero significado de la navidad - Música y Reflexión</title>
+    <!-- Conectamos al CSS del proyecto principal usando ../ -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="contenedor-blog">
+    <h1>Música, canto y más...</h1>
+
+    <!-- BARRA DE NAVEGACIÓN (Se ocultará si está dentro del modal) -->
+    <nav class="navbar" id="navbar-articulo">
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../hub-evangelio.html" class="btn-evangelio-nav">El Evangelio</a></li>
+            <li><a href="../acerca.html">Acerca de</a></li>
+            <li><a href="#" style="color: #999; cursor: default;">Testimonios (Pronto...)</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTROLES DE ACCESIBILIDAD -->
+    <div class="controles-letra">
+        <div class="grupo-control">
+            <span>Tamaño:</span>
+            <button id="btn-aumentar" class="btn-acc" title="Aumentar letra">A+</button>
+            <button id="btn-disminuir" class="btn-acc" title="Disminuir letra">A-</button>
+        </div>
+        <div class="grupo-control">
+            <span>Tema:</span>
+            <button class="btn-acc btn-tema" data-tema="claro" title="Tema Claro">☀️</button>
+            <button class="btn-acc btn-tema" data-tema="sepia" title="Tema Sepia">📜</button>
+            <button class="btn-acc btn-tema" data-tema="oscuro" title="Tema Oscuro">🌙</button>
+        </div>        
+    </div>
+
+    <!-- Título del Artículo -->
+    <div class="entrada" style="border-bottom: none; padding-bottom: 0;">
+        <h2>El Verdadero significado de la navidad</h2>
+    </div>
+
+    <!-- Reproductor de Audio (Opcional) -->
+    <div class="audio-container oculto" id="zona-audio" style="margin-bottom: 20px;">
+        <div style="display: flex; gap: 10px; align-items: center;">
+            <button id="btn-play-audio" class="btn-compartir" style="background-color: #1a73e8; display: flex; align-items: center; gap: 8px;">
+                🎧 Escuchar este artículo
+            </button>
+            <button id="btn-rewind" class="btn-compartir" style="background-color: #6c757d; display: none;" title="Retroceder 10s">
+                ⏪ 10s
+            </button>
+        </div>
+        <audio id="mi-audio" style="display: none;">
+            <source id="fuente-audio" src="https://archive.org/download/audios-musica-y-reflexion/reflex1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Aquí va el texto del artículo -->
+    <div id="articulo" class="entrada">
+        <p><strong>El Verdadero Significado de la Navidad</strong></p>
+        <p>La Navidad no es sólo luces, regalos o tradiciones. Es el momento en que el cielo se abrió y Dios decidió no quedarse lejos. No envió un mensaje; envió a su Hijo. No vino a juzgarnos; vino a rescatarnos. Esa noche, en un pesebre, comenzó la historia más grande de amor.</p>
+        <p>Pero para entender por qué vino, tenemos que ser honestos. Estábamos separados de Dios, sin forma de salvarnos. Habíamos fallado, y nuestras buenas obras no podían pagar la deuda. Necesitábamos un Salvador. Y Dios no nos dejó solos.</p>
+        <p><strong>La promesa antigua</strong></p>
+        <p>Siglos antes de que naciera, los profetas lo anunciaron. Isaías habló de una virgen que daría a luz a un niño y lo llamaría Emanuel, que significa "Dios con nosotros". En otro pasaje, anunció que ese niño sería llamado "Príncipe de Paz". No era un rumor: era una promesa.</p>
+        <figure class="imagen-articulo"><img src="../img/pesebre.webp" alt="Pesebre" loading="lazy" decoding="async"></figure>
+        <p>Y llegó el momento. En una noche silenciosa, en un pesebre humilde, el Verbo se hizo carne. El Dios eterno se vistió de humanidad. No vino con ejército ni con riquezas, sino con amor. Como dice el apóstol Juan en su evangelio, el Hijo de Dios vino a habitar entre nosotros, lleno de gracia y verdad.</p>
+        <p>Pero su misión no terminaba en el pesebre. Jesús vino a salvarnos. Vivió sin pecado, murió en la cruz y resucitó. El apóstol Pablo en su carta a los Romanos dice que Dios demostró su amor mientras aún éramos pecadores. Pagó el precio que nosotros no podíamos pagar. Por eso, el regalo de Navidad no es algo que se compra: es algo que se recibe.</p>
+        <figure class="imagen-articulo"><img src="../img/oracion_navidad.webp" alt="Oración" loading="lazy" decoding="async"></figure>
+        <p><strong>El regalo que transforma</strong></p>
+        <p>La Navidad es amor. Es el regalo de la vida eterna para todo el que cree. No es solo recordar un nacimiento; es recibir al Salvador. Y cuando lo recibes, todo cambia. La Navidad se convierte en gratitud, en esperanza y en una nueva vida.</p>
+    </div>
+
+    <!-- Botón de Compartir -->
+    <button class="btn-compartir" id="btn-compartir-articulo">➦ Compartir este artículo</button>
+
+</div>
+
+<footer>
+    <p class="frase">"Cantad a Jehová cántico nuevo; cantad a Jehová, toda la tierra. Cantad a Jehová, bendecid su nombre; anunciad de día en día su salvación."</p>
+    <p class="cita">Salmo 96:1-2</p>
+</footer>
+
+<script>
+// 👇 LÓGICA PARA OCULTAR EL MENÚ SI ESTAMOS EN EL MODAL 👇
+// Si la página está dentro de un iframe (window.self !== window.top), ocultamos el menú.
+if (window.self !== window.top) {
+    document.getElementById('navbar-articulo').style.display = 'none';
+}
+
+// Lógica para el Menú Hamburguesa (solo se ejecutará visible o no)
+const menuToggle = document.getElementById('mobile-menu');
+const navLinks = document.getElementById('nav-links');
+if(menuToggle) {
+    menuToggle.addEventListener('click', function() {
+        navLinks.classList.toggle('active');
+    });
+}
+
+// Lógica para el tamaño de la fuente
+let tamanoActual = 100; 
+const tamanoGuardado = localStorage.getItem('tamanoFuente');
+if (tamanoGuardado) {
+    tamanoActual = parseInt(tamanoGuardado);
+    document.body.style.fontSize = `${tamanoActual}%`;
+}
+document.getElementById('btn-aumentar').addEventListener('click', () => {
+    if (tamanoActual < 150) { tamanoActual += 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+document.getElementById('btn-disminuir').addEventListener('click', () => {
+    if (tamanoActual > 80) { tamanoActual -= 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+
+// Lógica para los temas
+const botonesTema = document.querySelectorAll('.btn-tema');
+const temaGuardado = localStorage.getItem('temaColor');
+if (temaGuardado && temaGuardado !== 'claro') { document.body.classList.add(`tema-${temaGuardado}`); }
+botonesTema.forEach(boton => {
+    boton.addEventListener('click', function() {
+        const tema = this.getAttribute('data-tema');
+        document.body.classList.remove('tema-oscuro', 'tema-sepia');
+        if (tema !== 'claro') { document.body.classList.add(`tema-${tema}`); }
+        localStorage.setItem('temaColor', tema);
+    });
+});
+
+// Lógica para compartir el artículo
+document.getElementById('btn-compartir-articulo').addEventListener('click', function() {
+    const url = window.location.href; 
+    const titulo = document.title.replace(" - Música y Reflexión", ""); 
+    const mensaje = `Te comparto este artículo: ${titulo}\n\nLéelo aquí: ${url}`;
+    window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(mensaje)}`, '_blank');
+});
+
+// Lógica para verificar si el audio existe antes de mostrarlo
+const btnAudio = document.getElementById('btn-play-audio');
+const miAudio = document.getElementById('mi-audio');
+const fuenteAudio = document.getElementById('fuente-audio');
+const urlAudio = fuenteAudio.getAttribute('src');
+
+if (urlAudio && urlAudio.trim() !== '') {
+    fetch(urlAudio, { method: 'HEAD' })
+        .then(response => {
+            if (response.ok) {
+                document.getElementById('zona-audio').classList.remove('oculto');
+                const btnRewind = document.getElementById('btn-rewind');
+
+                btnAudio.addEventListener('click', function() {
+                    if (miAudio.paused) {
+                        miAudio.play();
+                        this.innerHTML = '⏸ Pausar audio';
+                        btnRewind.style.display = 'inline-block'; 
+                    } else {
+                        miAudio.pause();
+                        this.innerHTML = '🎧 Escuchar este artículo';
+                    }
+                });
+
+                btnRewind.addEventListener('click', function() {
+                    miAudio.currentTime -= 10; 
+                });
+
+                miAudio.addEventListener('ended', function() {
+                    btnAudio.innerHTML = '🎧 Escuchar este artículo';
+                    btnRewind.style.display = 'none'; 
+                });
+
+            } else {
+                document.getElementById('zona-audio').classList.add('oculto');
+            }
+        })
+        .catch(error => {
+            document.getElementById('zona-audio').classList.add('oculto');
+        });
+} else {
+    document.getElementById('zona-audio').classList.add('oculto');
+}
+</script>
+
+</body>
+</html>
