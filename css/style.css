@@ -93,7 +93,7 @@ h1 {
   border: 0;
 }
 
-/* La Fachada (Tu imagen) */
+/* La Fachada (la imagen) */
 .video-fachada {
   position: absolute;
   top: 0;
@@ -231,16 +231,16 @@ footer .cita {
   border-left: 4px solid var(--letra-borde);
   padding: 15px;
   margin-top: 10px;
-  font-size: 1em; /* Un poquito más grande para leer mejor */
+  font-size: 1em;
   line-height: 1.6;
   color: var(--letra-texto); /* Un gris más oscuro, se lee mejor */
-  font-style: normal; /* 👈 ESTO QUITA LA CURSIVA */
-  font-family: 'Georgia', serif; /* 👈 Una fuente tipo libro, muy elegante */
+  font-style: normal;
+  font-family: 'Georgia', serif;
   border-radius: 0 5px 5px 0;
 }
 
 .contenedor-letra b {
-  color: var(--letra-borde); /* El azul de tu marca */
+  color: var(--letra-borde);
   font-size: 1.05rem;
 }
 
@@ -295,7 +295,7 @@ footer .cita {
   display: flex;
   align-items: center;
   justify-content: flex-end; /* Mantiene todo a la derecha */
-  flex-wrap: wrap; /* 👈 Permite que si no caben, bajen a la siguiente línea */
+  flex-wrap: wrap; /* Permite que si no caben, bajen a la siguiente línea */
   gap: 10px;
   margin-bottom: 20px;
   font-size: 0.9rem;
@@ -421,7 +421,7 @@ footer .cita {
 }
 
 .nav-links a:hover {
-  color: var(--letra-borde); /* El azul de tu marca */
+  color: var(--letra-borde);
 }
 
 /* Estilo especial para el botón del Evangelio */
@@ -452,8 +452,8 @@ footer .cita {
 .navbar {
     flex-direction: column; 
     align-items: flex-end; 
-    padding-bottom: 15px; /* 👈 Le da espacio extra abajo */
-    margin-bottom: 25px;  /* 👈 Separa la hamburguesa de los controles de tamaño */
+    padding-bottom: 15px; /* Le da espacio extra abajo */
+    margin-bottom: 25px;  /* Separa la hamburguesa de los controles de tamaño */
   }
 
   .controles-letra {
@@ -462,7 +462,7 @@ footer .cita {
     gap: 5px; /* Un pequeño espacio entre el grupo de letras y el de temas */
   }
 
-  /* 👇 NUEVA REGLA: Alinea el contenido interno de cada grupo a la derecha 👇 */
+  /* Alinea el contenido interno de cada grupo a la derecha */
   .grupo-control {
     justify-content: flex-end;
     width: 100%; /* Obliga al grupo a ocupar todo el ancho para poder empujar el contenido a la derecha */
