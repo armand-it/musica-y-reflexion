@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonios - Música y Reflexión</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="contenedor-blog">
+    <h1>Música, canto y más...</h1>
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar">
+        <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">☰</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="hub-evangelio.html" class="btn-evangelio-nav">El Evangelio</a></li>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="testimonios.html" style="color: var(--letra-borde);">Testimonios</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTROLES DE ACCESIBILIDAD -->
+    <div class="controles-letra">
+        <div class="grupo-control">
+            <span>Tamaño:</span>
+            <button id="btn-aumentar" class="btn-acc" title="Aumentar letra">A+</button>
+            <button id="btn-disminuir" class="btn-acc" title="Disminuir letra">A-</button>
+        </div>
+        
+        <div class="grupo-control">
+            <span>Tema:</span>
+            <button class="btn-acc btn-tema" data-tema="claro" title="Tema Claro">☀️</button>
+            <button class="btn-acc btn-tema" data-tema="sepia" title="Tema Sepia">📜</button>
+            <button class="btn-acc btn-tema" data-tema="oscuro" title="Tema Oscuro">🌙</button>
+        </div>
+    </div>
+
+    <!-- Contenido de Testimonios -->
+    <div class="entrada" style="border-bottom: none;">
+        <h2>Testimonios</h2>
+        <p><em>Historias reales de personas que han encontrado esperanza en este espacio.</em></p>
+
+        <p>Aquí compartiremos testimonios reales de quienes han sido bendecidos por la música y las reflexiones de este sitio. Cada testimonio se publica con el permiso explícito de su autor. No inventamos historias: lo que ves es lo que alguien vivió.</p>
+
+        <p>Aún no hay testimonios publicados. Si este espacio te ha bendecido y quieres compartirlo, puedes hacerlo aquí:</p>
+
+        <p style="margin-top: 15px;">
+            <a href="https://forms.gle/8CAN7AMx2AgY3g3e6" target="_blank" rel="noopener noreferrer" class="btn-compartir" style="background-color: #1a73e8; text-decoration: none; display: inline-block;">✉️ Comparte tu testimonio</a>
+        </p>
+
+        <p style="font-size: 0.9rem; color: #888; margin-top: 30px;">Cuando lleguen los primeros testimonios autorizados, se publicarán aquí con el permiso de sus autores.</p>
+    </div>
+</div>
+
+<footer>
+    <p class="frase">"Cantad a Jehová cántico nuevo; cantad a Jehová, toda la tierra. Cantad a Jehová, bendecid su nombre; anunciad de día en día su salvación."</p>
+    <p class="cita">Salmo 96:1-2</p>
+</footer>
+
+<script>
+// Lógica para el Menú Hamburguesa
+const menuToggle = document.getElementById('mobile-menu');
+const navLinks = document.getElementById('nav-links');
+menuToggle.addEventListener('click', function() {
+    navLinks.classList.toggle('active');
+});
+
+// Lógica para el tamaño de la fuente
+let tamanoActual = 100; 
+const tamanoGuardado = localStorage.getItem('tamanoFuente');
+if (tamanoGuardado) {
+    tamanoActual = parseInt(tamanoGuardado);
+    document.body.style.fontSize = `${tamanoActual}%`;
+}
+document.getElementById('btn-aumentar').addEventListener('click', () => {
+    if (tamanoActual < 150) { tamanoActual += 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+document.getElementById('btn-disminuir').addEventListener('click', () => {
+    if (tamanoActual > 80) { tamanoActual -= 10; document.body.style.fontSize = `${tamanoActual}%`; localStorage.setItem('tamanoFuente', tamanoActual); }
+});
+
+// Lógica para los Temas de Color
+const botonesTema = document.querySelectorAll('.btn-tema');
+const temaGuardado = localStorage.getItem('temaColor');
+if (temaGuardado && temaGuardado !== 'claro') { document.body.classList.add(`tema-${temaGuardado}`); }
+botonesTema.forEach(boton => {
+    boton.addEventListener('click', function() {
+        const tema = this.getAttribute('data-tema');
+        document.body.classList.remove('tema-oscuro', 'tema-sepia');
+        if (tema !== 'claro') { document.body.classList.add(`tema-${tema}`); }
+        localStorage.setItem('temaColor', tema);
+    });
+});
+</script>
+
+</body>
+</html>
