@@ -40,10 +40,6 @@
         </div>        
     </div>
 
-    <!-- Título del Artículo -->
-    <div class="entrada" style="border-bottom: none; padding-bottom: 0;">
-        <h2>Acercándonos al Rey</h2>
-    </div>
 
     <!-- Reproductor de Audio (Opcional) -->
     <div class="audio-container oculto" id="zona-audio" style="margin-bottom: 20px;">
@@ -62,7 +58,7 @@
 
     <!-- Aquí va el texto del artículo -->
     <div id="articulo" class="entrada">
-        <p><strong>Acercándonos al Rey</strong></p>
+        <h2>Acercándonos al Rey</h2>
         <p>A veces, al llegar al final de un año, miramos hacia atrás y vemos muchas preguntas sin respuesta. Hubo decisiones que no salieron como esperábamos, relaciones que se tensaron, planes que se truncaron. Y aunque no todo fue caos, sí hubo momentos en que las piezas no encajaron y el control se nos escapó de las manos.</p>
         <p>Pero la letra de "Gracia Sublime" nos lanza una verdad que cambia la perspectiva: "Pusiste en orden todo el caos. No niega que el caos exista; nos recuerda que hay Alguien capaz de transformarlo (Génesis 1:2).</p>
         <p>La canción habla del "Rey de gloria, el Rey de majestad", pero también dice que "conmueve el mundo con su estruendo" y que "nos asombra con maravillas". Es un contraste hermoso: un Rey tan grande que gobierna con justicia, pero tan cercano que se conmueve por nosotros.</p>
@@ -143,7 +139,7 @@ botonesTema.forEach(boton => {
 document.getElementById('btn-compartir-articulo').addEventListener('click', function() {
     const url = window.location.href; 
     const titulo = document.title.replace(" - Música y Reflexión", ""); 
-    const mensaje = `Te comparto este artículo: ${titulo}\n\nLéelo aquí: ${url}`;
+    const mensaje = `Te comparto este artículo: ${titulo}\n\nLéelo o escúchalo aquí: ${url}`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(mensaje)}`, '_blank');
 });
 
