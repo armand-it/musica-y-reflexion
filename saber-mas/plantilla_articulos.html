@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{TITULO}} - Música y Reflexión</title>
+    <!-- Conectamos al CSS del proyecto principal usando ../ -->
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
@@ -40,11 +41,6 @@
         </div>        
     </div>
 
-    <!-- Título del Artículo -->
-    <div class="entrada" style="border-bottom: none; padding-bottom: 0;">
-        <h2>{{TITULO}}</h2>
-    </div>
-
     <!-- Reproductor de Audio (Opcional) -->
     <div class="audio-container oculto" id="zona-audio" style="margin-bottom: 20px;">
         <div style="display: flex; gap: 10px; align-items: center;">
@@ -77,12 +73,11 @@
 
 <script>
 // LÓGICA PARA OCULTAR EL MENÚ SI ESTAMOS EN EL MODAL
-// Si la página está dentro de un iframe (window.self !== window.top), ocultamos el menú.
 if (window.self !== window.top) {
     document.getElementById('navbar-articulo').style.display = 'none';
 }
 
-// Lógica para el Menú Hamburguesa (solo se ejecutará visible o no)
+// Lógica para el Menú Hamburguesa
 const menuToggle = document.getElementById('mobile-menu');
 const navLinks = document.getElementById('nav-links');
 if(menuToggle) {
@@ -122,7 +117,7 @@ botonesTema.forEach(boton => {
 document.getElementById('btn-compartir-articulo').addEventListener('click', function() {
     const url = window.location.href; 
     const titulo = document.title.replace(" - Música y Reflexión", ""); 
-    const mensaje = `Te comparto este artículo: ${titulo}\n\nLéelo aquí: ${url}`;
+    const mensaje = `Te comparto este artículo: ${titulo}\n\nLéelo o escúchalo aquí: ${url}`;
     window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(mensaje)}`, '_blank');
 });
 
@@ -170,6 +165,7 @@ if (urlAudio && urlAudio.trim() !== '') {
     document.getElementById('zona-audio').classList.add('oculto');
 }
 </script>
+<!-- GoatCounter -->
 <script data-goatcounter="https://musicayreflexion.goatcounter.com/count"
         data-goatcounter-settings='{"allow_frame": true}'
         async src="//gc.zgo.at/count.js">
